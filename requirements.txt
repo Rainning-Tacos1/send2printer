@@ -1,0 +1,3 @@
+python-escpos[all]
+python-dotenv
+filetype
